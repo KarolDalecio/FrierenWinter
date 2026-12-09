@@ -1,0 +1,18 @@
+# Java compiled files
+*.class
+
+# IDE configuration
+.idea/
+.vscode/
+
+# Build directories
+out/
+bin/
+build/
+
+# Exported videos
+*.mp4
+
+# Temporary files
+*.tmp
+*.log
